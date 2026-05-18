@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-color: #3b82f6;
+  --success-color: #10b981;
+  --warning-color: #f59e0b;
+  --danger-color: #ef4444;
+  --info-color: #06b6d4;
+  --bg-dark: #0a0e17;
+  --bg-card: #111827;
+  --border-color: #1f2937;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-dark);
+  color: #e5e7eb;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}
+
+.card {
+  @apply bg-dark-800 rounded-lg border border-dark-600 p-4;
+}
+
+.card-header {
+  @apply flex items-center justify-between mb-4 pb-3 border-b border-dark-600;
+}
+
+.card-title {
+  @apply text-lg font-semibold text-white flex items-center gap-2;
+}
+
+.status-dot {
+  @apply w-2 h-2 rounded-full;
+}
+
+.status-dot.online {
+  @apply bg-success animate-pulse;
+}
+
+.status-dot.offline {
+  @apply bg-danger;
+}
+
+.status-dot.warning {
+  @apply bg-warning animate-pulse;
+}
+
+.btn {
+  @apply px-4 py-2 rounded-md font-medium transition-all duration-200;
+}
+
+.btn-primary {
+  @apply bg-primary-500 hover:bg-primary-600 text-white;
+}
+
+.btn-danger {
+  @apply bg-danger hover:bg-red-600 text-white;
+}
+
+.btn-secondary {
+  @apply bg-dark-600 hover:bg-dark-500 text-gray-300;
+}
+
+.input {
+  @apply w-full px-3 py-2 bg-dark-700 border border-dark-600 rounded-md text-white placeholder-gray-500 focus:outline-none focus:border-primary-500;
+}
+
+.badge {
+  @apply px-2 py-1 text-xs font-medium rounded-full;
+}
+
+.badge-success {
+  @apply bg-success/20 text-success;
+}
+
+.badge-warning {
+  @apply bg-warning/20 text-warning;
+}
+
+.badge-danger {
+  @apply bg-danger/20 text-danger;
+}
+
+.badge-info {
+  @apply bg-info/20 text-info;
+}
+
+.alert-animation {
+  animation: alertFlash 0.5s ease-in-out infinite alternate;
+}
+
+@keyframes alertFlash {
+  0% {
+    background-color: rgba(239, 68, 68, 0.1);
+  }
+  100% {
+    background-color: rgba(239, 68, 68, 0.3);
+  }
+}
+
+.glow-border {
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.3), inset 0 0 10px rgba(59, 130, 246, 0.1);
+}
+
+.data-grid {
+  @apply grid gap-4;
+}
+
+.stat-card {
+  @apply bg-dark-800 rounded-lg border border-dark-600 p-4 flex items-center gap-4;
+}
+
+.stat-icon {
+  @apply w-12 h-12 rounded-lg flex items-center justify-center text-2xl;
+}
+
+.stat-content {
+  @apply flex-1;
+}
+
+.stat-value {
+  @apply text-2xl font-bold text-white;
+}
+
+.stat-label {
+  @apply text-sm text-gray-400;
+}

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../test/images
+test: ../test/images
+
+nc: 1
+names: ['person']
+
+roboflow:
+  workspace: test-ml6ty
+  project: yolov10person
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/test-ml6ty/yolov10person/dataset/1
